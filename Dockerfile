@@ -6,7 +6,7 @@ RUN apt-get update && \
 
 COPY mybubblesort.deb /tmp/mybubblesort.deb
 
-RUN dpkg -i /tmp/mybubblesortdeb || apt-get install -f -y
+RUN dpkg -i /tmp/mybubblesort.deb || apt-get install -f -y
 
 WORKDIR /usr/local/bin
 
